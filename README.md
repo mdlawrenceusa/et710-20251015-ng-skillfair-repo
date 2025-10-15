@@ -1,0 +1,1 @@
+# et710-20251015-ng-skillfair-repo
